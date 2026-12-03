@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wannapat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;500&display=swap">
+  <!-- The page's width without the scrollbar, which every size in styles.css
+       is scaled to (set before anything is drawn; script.js keeps it up to
+       date). -->
+  <script>document.documentElement.style.setProperty("--vw", document.documentElement.clientWidth + "px");</script>
+  <link rel="stylesheet" href="styles.css?v=20261203c">
+</head>
+<body>
+  <header class="nav nav--over-landing">
+    <a class="nav__logo" href="index.html" aria-label="Wannapat, home">
+      <img class="nav__logo-black" src="assets/logo-nav-black.svg" width="155" height="22" alt="">
+      <img class="nav__logo-white" src="assets/logo-nav-white.svg" width="155" height="22" alt="">
+    </a>
+    <a class="nav__link nav__link--home is-current" aria-current="page" href="index.html">Home</a>
+    <a class="nav__link nav__link--work" href="work.html">Work</a>
+    <a class="nav__link nav__link--about" href="about.html">About</a>
+    <p class="nav__clock" aria-label="Time in Bangkok">Bangkok, TH   12.00.00</p>
+  </header>
+
+  <main>
+    <!-- Figma "D3-Homepage" (2413:171) -->
+    <section class="landing">
+      <video class="landing__bg" src="assets/landing.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+      <h1 class="landing__title"><img class="landing__logo" src="assets/logo-wannapat-large.svg" width="758" height="107" alt="Wannapat"></h1>
+    </section>
+
+    <div class="layout layout--home">
+      <aside class="sidebar sidebar--desktop-only">
+        <p class="sidebar__about">Hello, I am Pat, Wannapat Krittayakiatkul, an interdisciplinary designer based in Bangkok, Thailand. My work moves between graphic design and hands-on craft experimentation, with a focus on art direction, visual identity, design systems, fashion and photography. Grounded in research and experimentation, my process often brings tactile, handmade qualities into my visual work.</p>
+        <div class="sidebar__contact">
+          <span>Email</span><a href="mailto:wannapat.pat@gmail.com">wannapat.pat@gmail.com</a>
+          <span>Tel.</span><a href="tel:+66813047584">+66 81 304 7584</a>
+          <a class="sidebar__social sidebar__social--first" href="https://www.instagram.com/ppatdays/" target="_blank" rel="noopener">@ppatdays</a>
+        </div>
+      </aside>
+      <section class="work" aria-labelledby="selected-work">
+        <h2 class="work__heading" id="selected-work">Selected Work</h2>
+        <div class="grid" data-limit="8"></div>
+        <a class="work__more" href="work.html">View All Work</a>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js?v=20261203c"></script>
+</body>
+</html>

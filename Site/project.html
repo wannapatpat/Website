@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wannapat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;500&display=swap">
+  <!-- The page's width without the scrollbar, which every size in styles.css
+       is scaled to (set before anything is drawn; script.js keeps it up to
+       date). -->
+  <script>document.documentElement.style.setProperty("--vw", document.documentElement.clientWidth + "px");</script>
+  <link rel="stylesheet" href="styles.css?v=20261203c">
+</head>
+<body>
+  <header class="nav">
+    <a class="nav__logo" href="index.html" aria-label="Wannapat, home">
+      <img class="nav__logo-black" src="assets/logo-nav-black.svg" width="155" height="22" alt="">
+      <img class="nav__logo-white" src="assets/logo-nav-white.svg" width="155" height="22" alt="">
+    </a>
+    <a class="nav__link nav__link--home" href="index.html">Home</a>
+    <a class="nav__link nav__link--work" href="work.html">Work</a>
+    <a class="nav__link nav__link--about" href="about.html">About</a>
+    <p class="nav__clock" aria-label="Time in Bangkok">Bangkok, TH   12.00.00</p>
+  </header>
+
+  <!-- Figma "D3-Single Work-…": one page for every project, filled in by
+       project.js from projects.js (project.html?work=suwan-kiri, …). -->
+  <aside class="project-info">
+    <div class="project-info__head">
+      <h2 class="project-info__name"></h2>
+      <p class="project-info__year"></p>
+      <p class="project-info__type"></p>
+    </div>
+    <div class="project-info__body"></div>
+    <div class="project-info__team" hidden>
+      <h3>Collaborator</h3>
+      <ul></ul>
+    </div>
+  </aside>
+
+  <main class="project">
+    <div class="back">
+      <a class="back__link" href="work.html">
+        <span class="back__label">Back</span>
+        <svg class="back__arrow" viewBox="0 0 5 10" aria-hidden="true"><path d="M4.5 0.5 0.5 5l4 4.5"/></svg>
+      </a>
+      <h1 class="back__title is-current"></h1>
+    </div>
+    <a class="next" href="work.html">
+      <span class="next__label">Next</span>
+      <svg class="next__arrow" viewBox="0 0 5 10" aria-hidden="true"><path d="M0.5 0.5 4.5 5l-4 4.5"/></svg>
+    </a>
+    <div class="collage"></div>
+    <a class="to-top" href="#">Back to the top</a>
+  </main>
+
+  <script src="projects.js?v=20261203c"></script>
+  <script src="script.js?v=20261203c"></script>
+  <script src="project.js?v=20261203c"></script>
+</body>
+</html>
